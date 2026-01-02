@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Free Smile — стоматологія в Бучі</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<header class="header">
+  <div class="container header-inner">
+    <img src="assets/logo.png" alt="Free Smile" class="logo"/>
+    <div class="header-actions">
+      <a href="tel:0630633366" class="call">📞</a>
+      <button class="burger">☰</button>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <h1>Free Smile — сучасна стоматологія в Бучі</h1>
+    <p>Комфортне лікування зубів без болю та навʼязування</p>
+    <a href="#form" class="btn-primary">Записатися</a>
+  </div>
+</section>
+
+<section class="video-section">
+  <div class="container">
+    <div class="video-wrapper">
+      <video src="assets/video.mp4" autoplay muted loop playsinline></video>
+    </div>
+    <p class="caption">Атмосфера Free Smile</p>
+  </div>
+</section>
+
+<section class="services">
+  <div class="container">
+    <h2>Послуги</h2>
+    <div class="grid">
+      <div class="card">Терапія</div>
+      <div class="card">Імплантація</div>
+      <div class="card">Ортопедія</div>
+      <div class="card">Ортодонтія</div>
+      <div class="card">Профгігієна</div>
+    </div>
+  </div>
+</section>
+
+<section class="aesthetic">
+  <div class="container">
+    <p>Естетика в деталях</p>
+  </div>
+</section>
+
+<section class="before-after">
+  <div class="container">
+    <h2>До / Після</h2>
+    <p>Реальні роботи Free Smile (з Instagram)</p>
+  </div>
+</section>
+
+<section class="reviews">
+  <div class="container">
+    <h2>Відгуки пацієнтів</h2>
+    <p>⭐⭐⭐⭐⭐ Google Reviews</p>
+  </div>
+</section>
+
+<section class="contacts">
+  <div class="container">
+    <h2>Контакти</h2>
+    <p>м. Буча, Нове шосе, 8</p>
+    <p>Телефон: <a href="tel:0630633366">063 063 33 66</a></p>
+
+    <iframe
+      src="https://www.google.com/maps?q=Нове%20шосе%208%20Буча&output=embed"
+      loading="lazy">
+    </iframe>
+
+    <form id="form">
+      <input type="text" placeholder="Імʼя" required/>
+      <input type="tel" placeholder="Телефон" required/>
+      <button type="submit">Записатися</button>
+    </form>
+  </div>
+</section>
+
+<footer class="footer">
+  <p>in smile we trust<br/>by Dr Skorobogach</p>
+</footer>
+
+</body>
+</html>
